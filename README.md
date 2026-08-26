@@ -2,6 +2,11 @@
 
 An AI-powered conversational web application that turns Lenny's Podcast and Newsletter transcripts into grounded answers, Ship 30 for 30 essays (~1,250 words), and interactive visual HTML artifacts. Built with a FastAPI backend, PostgreSQL with `pgvector`, a React frontend, and a flexible agent architecture supporting both local Ollama and cloud LLM providers.
 
+Architecture of Lenny Growth Assistant
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/f47c7a64-a707-4440-973f-56c011b14566" />
+
+
 ---
 
 ## 1. Project Overview
