@@ -6,6 +6,7 @@ Architecture of Lenny Growth Assistant
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/f47c7a64-a707-4440-973f-56c011b14566" />
 
+Live Project working video: https://youtu.be/jjMiBdyibs0?si=IVSef8db0Mr24qZr
 
 ---
 
